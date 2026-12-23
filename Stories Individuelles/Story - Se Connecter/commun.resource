@@ -79,7 +79,11 @@ Le Port 9222 Doit Etre Libre
     Should Be Equal As Integers    ${r.rc}    0
 
 Déconnexion Puis Fermeture
-    Run Keyword And Ignore Error    Effectuer Une Déconnexion Réussie
+    ${connecte}=    Run Keyword And Return Status
+    ...    Page Should Contain Element    ${LIEN SE DECONNECTER}
+    IF    ${connecte}
+        Run Keyword And Ignore Error    Effectuer Une Déconnexion Réussie
+    END
     Fermer Le Navigateur
 
 Ouvrir Le Navigateur Et Accéder A La Page d'Accueil
