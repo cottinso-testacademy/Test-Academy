@@ -1,5 +1,5 @@
 *** Settings ***  
-Resource    commun.resource
+Resource    communclaudejenkins.resource
 Test Teardown    Fermer Le Navigateur
 
 *** Test Cases ***
