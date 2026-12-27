@@ -8,6 +8,7 @@ Test Setup       Revenir A La Page d'Accueil Sans Session
 Le Tableau de Bord Doit Etre Visible Après Une Connexion Réussie
     Effectuer Une Connexion Réussie
     Vérifier Que Le Tableau De Bord Est Visible
+    [Teardown]    Run Keyword And Ignore Error    Se Déconnecter
 
 Le lien de Connexion Devrait Etre Visible Après Une Déconnexion Réussie
     Effectuer Une Connexion Réussie
